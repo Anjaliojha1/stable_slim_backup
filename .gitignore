@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# model weights
+*.pth
+*.pkl
+
+# outputs
+results/
+*.png
+*.pdf
+
+# data
+data/
+dataset/
