@@ -1,0 +1,37 @@
+{
+  "experiment_id": "run_20260417_184147",
+  "timestamp": "2026-04-17T18:41:47.528265",
+  "phase": "phase3_mlp_router",
+  "config": {
+    "model_path": "models/model_path2/model.pth",
+    "router_path": "models/mlp_router.pth",
+    "num_classes": 200,
+    "num_samples": 50,
+    "router_threshold": 0.5,
+    "controller": {
+      "cost_early": 0.3,
+      "cost_full": 1.0,
+      "accuracy_decay": 0.95,
+      "energy_decay": 0.95,
+      "accuracy_penalty": 1.0
+    }
+  },
+  "summary_metrics": {
+    "accuracy_pct": 88.0,
+    "correct_count": 44,
+    "total_samples": 50,
+    "early_exit_count": 24,
+    "full_model_count": 26,
+    "early_exit_pct": 48.0,
+    "full_model_pct": 52.0,
+    "routed_early_count": 24,
+    "routed_full_count": 26,
+    "routed_early_pct": 48.0,
+    "routed_full_pct": 52.0,
+    "avg_confidence": 0.700151,
+    "avg_p_full": 0.562844,
+    "final_accuracy_debt": 2.0941,
+    "final_energy_deficit": 11.8041,
+    "final_policy": "early"
+  }
+}

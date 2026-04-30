@@ -1,0 +1,39 @@
+{
+  "experiment_id": "run_20260415_172941",
+  "timestamp": "2026-04-15T17:29:41.759157",
+  "config": {
+    "model_path": "model.pth",
+    "num_classes": 200,
+    "num_samples": 500,
+    "base_threshold": 0.75,
+    "alpha": 1.5,
+    "beta": 0.3,
+    "threshold_min": 0.2,
+    "threshold_max": 0.95,
+    "controller": {
+      "cost_early": 0.3,
+      "cost_full": 1.0,
+      "accuracy_decay": 0.95,
+      "energy_decay": 0.95,
+      "accuracy_penalty": 1.0
+    }
+  },
+  "summary_metrics": {
+    "accuracy_pct": 45.6,
+    "correct_count": 228,
+    "total_samples": 500,
+    "early_exit_count": 314,
+    "full_model_count": 186,
+    "early_exit_pct": 62.8,
+    "full_model_pct": 37.2,
+    "decided_by_confidence": 58,
+    "decided_by_controller": 442,
+    "decided_by_confidence_pct": 11.6,
+    "decided_by_controller_pct": 88.4,
+    "avg_confidence": 0.320784,
+    "avg_dynamic_threshold": 0.69763,
+    "final_accuracy_debt": 11.9646,
+    "final_energy_deficit": 11.4995,
+    "final_policy": "full"
+  }
+}
